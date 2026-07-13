@@ -1,0 +1,16 @@
+time_day,cause,nb
+Night,Distracted Driving,6771
+Evening,Distracted Driving,6700
+Evening,Drunk Driving,6686
+Night,Drunk Driving,6654
+Afternoon,Mechanical Failure,6645
+Evening,Speeding,6624
+Morning,Speeding,6620
+Night,Speeding,6618
+Night,Weather,6616
+Morning,Mechanical Failure,6602
+Afternoon,Drunk Driving,6596
+Afternoon,Speeding,6584
+Morning,Weather,6581
+Afternoon,Distracted Driving,6574
+Night,Mechanical Failure,6572

@@ -1,0 +1,4 @@
+severity,avg_alcohol,nb
+Severe,0.125,43935
+Moderate,0.125,44002
+Minor,0.125,44063

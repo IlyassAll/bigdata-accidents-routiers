@@ -43,10 +43,25 @@ services:
     depends_on:
       - namenode
       - datanode
+      - resourcemanager
     env_file:
       - ./hadoop.env
     ports:
       - "8042:8042"
+
+  historyserver:
+    image: bde2020/hadoop-historyserver:2.0.0-hadoop3.2.1-java8
+    container_name: historyserver
+    depends_on:
+      - namenode
+      - datanode
+      - resourcemanager
+    env_file:
+      - ./hadoop.env
+    ports:
+      - "8188:8188"
+    volumes:
+      - hadoop_historyserver:/hadoop/yarn/timeline
 
   hive-metastore-postgresql:
     image: bde2020/hive-metastore-postgresql:2.3.0
@@ -63,19 +78,22 @@ services:
       - namenode
     ports:
       - "9083:9083"
+    volumes:
+      - ./hive-site.xml:/opt/hive/conf/hive-site.xml
 
   hive-server:
     image: bde2020/hive:2.3.2-postgresql-metastore
     container_name: hive-server
     env_file:
       - ./hadoop.env
-    environment:
-      HIVE_CORE_CONF_javax_jdo_option_ConnectionURL: "jdbc:postgresql://hive-metastore/metastore"
     depends_on:
       - hive-metastore
     ports:
       - "10000:10000"
+    volumes:
+      - ./hive-site.xml:/opt/hive/conf/hive-site.xml
 
 volumes:
   hadoop_namenode:
   hadoop_datanode:
+  hadoop_historyserver:

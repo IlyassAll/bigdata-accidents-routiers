@@ -1,0 +1,16 @@
+weather,severity,nb
+Rainy,Minor,8951
+Windy,Minor,8948
+Clear,Moderate,8903
+Windy,Moderate,8852
+Rainy,Severe,8848
+Windy,Severe,8826
+Snowy,Severe,8820
+Clear,Minor,8805
+Rainy,Moderate,8763
+Foggy,Moderate,8757
+Snowy,Moderate,8727
+Foggy,Severe,8723
+Clear,Severe,8718
+Snowy,Minor,8702
+Foggy,Minor,8657
